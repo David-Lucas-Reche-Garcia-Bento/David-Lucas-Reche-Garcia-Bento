@@ -1,9 +1,7 @@
-
-<h1 align="center">Hello word👋 I am David</h1>
+<h1 align="center">Ola mundo👋 Eu sou David</h1>
 👨‍💻 sobre mim :
 <p>
 🚀 Eu sou um desenvolvedor que gosto muito de codificar diversas coisas, principalmente o que me pedirem, ultimamente estou tentando criar jogos e api por diversão, mas ainda estou aprendendo
-
 </p>
 🌐 Languages
 <p align="left">
@@ -23,13 +21,12 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40" alt="VS Code"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" width="40" height="40" alt="IntelliJ IDEA"/>
   <img align="center" alt="Postgres" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg">
-
 </p>
 
 
-✍️ Random Dev Quote
+✍️ Frase motivacional aleatoria
 <p align="center">
- "se você só encherga escuridão a sua frente, talvez esteja com os olhos fechados"
+ "Se você só encherga escuridão a sua frente, talvez esteja com os olhos fechados"
 </p>
 
 ---
