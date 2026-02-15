@@ -1,7 +1,7 @@
 <h1 align="center">Ola mundo👋 Eu sou David</h1>
 👨‍💻 sobre mim :
 <p>
-🚀 Eu sou um desenvolvedor que gosto muito de codificar diversas coisas, principalmente o que me pedirem, ultimamente estou tentando criar jogos e api por diversão, mas ainda estou aprendendo
+🚀 Eu sou um desenvolvedor que gosto muito de codificar diversas coisas. 
 </p>
 🌐 Languages
 <p align="left">
